@@ -10,4 +10,13 @@ Personal notes and exercises exploring formal verification languages and tools, 
 
 This repository assumes a Neovim setup based on [vasile-lazyvim-config](https://github.com/vasigorc/vasile-lazyvim-config).
 
-For the TLA+ workflow (TLC model checking, `.cfg` scaffolding with `:TlaInitCfg`, and PlusCal translation with `:TlaTranslate`), see the [TLA+ setup notes](https://github.com/vasigorc/vasile-lazyvim-config/blob/main/docs/plugins/tlaplus/README.md).
+For full configuration details, see the [TLA+ setup notes](https://github.com/vasigorc/vasile-lazyvim-config/blob/main/docs/plugins/tlaplus/README.md).
+
+### Basic Neovim Commands
+
+| Key / Command | Action |
+| --- | --- |
+| `\c` | Save the current `.tla` buffer, ensure the sibling `.cfg` exists, and run TLC model checking (`<localleader>c`). |
+| `:TlaInitCfg[!]` | Create (or open) a starter sibling `.cfg` file for the current `.tla` spec (`!` overwrites an existing file). |
+| `:TlaInstall` | Download `tla2tools.jar` into `~/.cache/nvim/tla.nvim/tla2tools.jar`. |
+| `:TlaTranslate` | Translate PlusCal in the current `.tla` file into TLA+. |
