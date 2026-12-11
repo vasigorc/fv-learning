@@ -1,0 +1,11 @@
+# TLC model checker artifacts
+states/
+*_TTrace_*.tla
+*_TTrace_*.bin
+
+# TLA+ Toolbox / PlusCal artifacts
+*.toolbox/
+*.old
+
+# OS / Editor
+.DS_Store
